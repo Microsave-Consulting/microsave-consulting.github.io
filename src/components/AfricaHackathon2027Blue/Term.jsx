@@ -43,6 +43,16 @@ export default function Term({ children, tip }) {
         .a27-term:focus,
         .a27-term.is-open { background: rgba(27, 102, 209, 0.2); }
         .a27-term:focus-visible { box-shadow: 0 0 0 2px rgba(27, 102, 209, 0.45); }
+        /* small "i" icon set as a subscript at the end of the term,
+           so it reads as hoverable */
+        .a27-term-icon {
+          display: inline-block;
+          width: 0.62em;
+          height: 0.62em;
+          margin-left: 0.15em;
+          vertical-align: sub;
+          color: #1b66d1;
+        }
         .a27-term-tip {
           position: absolute;
           left: 50%;
@@ -106,6 +116,11 @@ export default function Term({ children, tip }) {
         onKeyDown={(e) => { if (e.key === "Escape") { setOpen(false); e.currentTarget.blur(); } }}
       >
         {children}
+        <svg className="a27-term-icon" viewBox="0 0 16 16" aria-hidden="true">
+          <circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" strokeWidth="1.5" />
+          <circle cx="8" cy="4.9" r="1" fill="currentColor" />
+          <path d="M8 7.2v4.4" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+        </svg>
         <span className="a27-term-arrow" aria-hidden="true" />
         <span className="a27-term-tip" role="tooltip" id={id} ref={bubbleRef}>
           {tip}
