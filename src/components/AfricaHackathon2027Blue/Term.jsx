@@ -43,14 +43,14 @@ export default function Term({ children, tip }) {
         .a27-term:focus,
         .a27-term.is-open { background: rgba(27, 102, 209, 0.2); }
         .a27-term:focus-visible { box-shadow: 0 0 0 2px rgba(27, 102, 209, 0.45); }
-        /* small "i" icon set as a subscript at the end of the term,
+        /* small "i" icon set as a superscript at the end of the term,
            so it reads as hoverable */
         .a27-term-icon {
           display: inline-block;
           width: 0.62em;
           height: 0.62em;
           margin-left: 0.15em;
-          vertical-align: sub;
+          vertical-align: super;
           color: #1b66d1;
         }
         .a27-term-tip {
