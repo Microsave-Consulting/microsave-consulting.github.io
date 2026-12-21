@@ -148,7 +148,7 @@ export default function Africa2027Hero() {
               </svg>
               Registration closes February 1, 2027
             </p>
-            <a className="a27-hero-btn" href={APPLY_URL}>Apply for Hackathon</a>
+            <a className="a27-hero-btn" href={APPLY_URL} target="_blank" rel="noopener noreferrer">Apply for Hackathon</a>
             <p className="a27-hero-orgs-label">Organized by</p>
             <div className="a27-hero-orgs">
               <img className="is-cmu" src={`${A}/org_cmu.png`} alt="Carnegie Mellon University Africa" width={200} height={169} />
