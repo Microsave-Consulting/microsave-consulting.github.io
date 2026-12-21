@@ -52,28 +52,16 @@ export default function Africa2027About() {
             <p>
               Organised jointly by{" "}
               <strong>Carnegie Mellon University Africa&apos;s Upanzi DPI Network</strong>{" "}
-              and <strong>MSC (MicroSave Consulting)</strong>, the Africa Digital
-              ID Hackathon 2027 will encourage developing innovative, locally
-              contextualised use cases of{" "}
-              <Term tip={WALLET_TIP}>digital identity wallets</Term> and{" "}
-              <Term tip={VC_TIP}>Verifiable Credentials (VCs)</Term>.
+              and <strong>MSC (MicroSave Consulting)</strong>, the Africa Digital ID Hackathon 2027 will focus on developing innovative, locally contextualised use cases of national digital ID. We also encourage applications that highlight use of{" "}
+              <Term tip={WALLET_TIP}>digital identity wallets</Term> and <Term tip={VC_TIP}>Verifiable Credentials (VCs)</Term> in the African continent.
             </p>
             <p>
               The hackathon invites university students to design and prototype
-              solutions of national digital ID, preferably using digital identity wallets and Verifiable
-              Credentials, with expert mentorship, regional semi-finals, and a
+              solutions of national digital ID with expert mentorship, regional semi-finals, and a
               grand finale at the{" "}
               <strong>ID4Africa Annual General Meeting 2027, in Cape Town, South Africa</strong>.
             </p>
-            <p>
-              As African countries continue to strengthen their digital public
-              infrastructure, digital identity wallets and Verifiable
-              Credentials offer new opportunities to make national digital
-              identity more portable, interoperable, and user-centric. They let
-              individuals hold and share verified information about themselves
-              across institutions and services, reducing repeated verification
-              and improving access to essential services.
-            </p>
+  
             <p>
               As a participant, you will get to explore how these technologies
               can address real-world challenges across various sectors such as
