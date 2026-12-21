@@ -145,7 +145,7 @@ export default function Africa2027Navbar() {
                 </a>
               ))}
             </div>
-            <a className="a27-nav-cta" href={APPLY_URL}>
+            <a className="a27-nav-cta" href={APPLY_URL} target="_blank" rel="noopener noreferrer">
               Apply for Hackathon
             </a>
           </div>
@@ -166,7 +166,7 @@ export default function Africa2027Navbar() {
             {l.label}
           </a>
         ))}
-        <a className="a27-nav-cta" href={APPLY_URL} onClick={() => setOpen(false)}>
+        <a className="a27-nav-cta" href={APPLY_URL} target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)}>
           Apply for Hackathon
         </a>
       </div>

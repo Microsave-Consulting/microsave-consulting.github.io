@@ -28,7 +28,7 @@ export default function Africa2027Registration() {
               Form your team of 2 to 5, pick a challenge that matters to your
               community, and submit your idea by <strong>1 February 2027</strong>.
             </p>
-            <a className="a27-btn" href={APPLY_URL}>
+            <a className="a27-btn" href={APPLY_URL} target="_blank" rel="noopener noreferrer">
               Apply for Hackathon <span aria-hidden="true">↗</span>
             </a>
           </div>
